@@ -1,0 +1,30 @@
+body {
+    font-family: sans-serif;
+    margin: 20px;
+}
+
+nav a {
+    margin-right: 10px;
+}
+
+table {
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 5px;
+}
+
+label {
+    display: block;
+    margin-top: 8px;
+}
+
+td.acciones form {
+    display: inline;
+}
+
+.error {
+    color: red;
+}
